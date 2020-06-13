@@ -27,4 +27,5 @@ Langkah Membuat program biodata dengan kode .html dan .php :
 10. Setelah selesai semua latihan. Buat repository baru di github dengan judul Pemrograman_PHP
 11. Jika sudah membuat repository baru di github langkah selanjutnya upload/push data yg di htdocs
 ![WhatsApp Image 2020-06-12 at 01 09 19](https://user-images.githubusercontent.com/62318770/84570098-c782bb80-ad3f-11ea-8db5-7a0af6096976.jpeg)
-
+12. Hasil upload/push di github
+13. Setelah selesai semua tulis langkah-langkah di wiki
