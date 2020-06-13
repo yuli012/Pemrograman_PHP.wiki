@@ -1,12 +1,20 @@
 Langkah Membuat program biodata dengan kode .html dan .php :
 1. Nyalakan XAMPP
-
-2. Ketikan kode .html dan .php untuk menampilkan gambar sebagai berikut
+![K](https://user-images.githubusercontent.com/62318770/84569724-91443c80-ad3d-11ea-800f-9a4e2ee53b92.PNG)
+2. Latihan 1 Ketikan kode .html dan .php untuk menampilkan gambar sebagai berikut
 ![A](https://user-images.githubusercontent.com/62318770/84569341-9653bc80-ad3a-11ea-926b-e37ebaf566af.PNG)
 3. ketikan code Biodata.html dan biodata.php
 ![B](https://user-images.githubusercontent.com/62318770/84569435-63f68f00-ad3b-11ea-8ee5-d554a9d88895.PNG)
 ![C](https://user-images.githubusercontent.com/62318770/84569509-09116780-ad3c-11ea-832a-2be538c95914.PNG)
 4. Save di htdocs XAMPP
-
+![L](https://user-images.githubusercontent.com/62318770/84569725-91dcd300-ad3d-11ea-979d-e7517ee0ae7d.PNG)
 5. Hasil kodingan Biodata
 ![D](https://user-images.githubusercontent.com/62318770/84569527-247c7280-ad3c-11ea-8088-e05df55cb4f9.PNG)
+![E](https://user-images.githubusercontent.com/62318770/84569715-8d181f00-ad3d-11ea-8389-0e6b16ca92af.PNG)
+![F](https://user-images.githubusercontent.com/62318770/84569716-8e494c00-ad3d-11ea-8bde-588cf5c354c4.PNG)
+6.Latihan 2 Ketikan kode .html dan .php untuk menampilkan gambar sebagai berikut
+![G](https://user-images.githubusercontent.com/62318770/84569717-8ee1e280-ad3d-11ea-9751-086f0b2e87ce.PNG)
+![H](https://user-images.githubusercontent.com/62318770/84569718-8f7a7900-ad3d-11ea-8c69-aa7ee4a48bda.PNG)
+![I](https://user-images.githubusercontent.com/62318770/84569719-90aba600-ad3d-11ea-9ba6-09982f9087a2.PNG)
+![J](https://user-images.githubusercontent.com/62318770/84569721-90aba600-ad3d-11ea-8926-2515bb765d9e.PNG)
+![L](https://user-images.githubusercontent.com/62318770/84569725-91dcd300-ad3d-11ea-979d-e7517ee0ae7d.PNG)
