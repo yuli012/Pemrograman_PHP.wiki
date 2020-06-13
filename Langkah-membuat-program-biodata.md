@@ -14,7 +14,7 @@ Langkah Membuat program biodata dengan kode .html dan .php :
 ![F](https://user-images.githubusercontent.com/62318770/84569716-8e494c00-ad3d-11ea-8bde-588cf5c354c4.PNG)
 6. Latihan 2 Ketikan kode .html dan .php untuk menampilkan gambar sebagai berikut
 ![M](https://user-images.githubusercontent.com/62318770/84569863-660e1d00-ad3e-11ea-92db-ec7e49bcf104.PNG)
-![N](https://user-images.githubusercontent.com/62318770/84569865-68707700-ad3e-11ea-8214-a484f8374652.PNG)
+![Q](https://user-images.githubusercontent.com/62318770/84570310-8f7c7800-ad41-11ea-8e9b-40f86f2b0a01.PNG)
 7. Ketikan code formmhs.html dan mhs.php
 ![I](https://user-images.githubusercontent.com/62318770/84569719-90aba600-ad3d-11ea-9ba6-09982f9087a2.PNG)
 ![J](https://user-images.githubusercontent.com/62318770/84569721-90aba600-ad3d-11ea-8926-2515bb765d9e.PNG)
