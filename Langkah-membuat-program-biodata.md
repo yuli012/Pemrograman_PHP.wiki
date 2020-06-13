@@ -12,7 +12,7 @@ Langkah Membuat program biodata dengan kode .html dan .php :
 ![D](https://user-images.githubusercontent.com/62318770/84569527-247c7280-ad3c-11ea-8088-e05df55cb4f9.PNG)
 ![E](https://user-images.githubusercontent.com/62318770/84569715-8d181f00-ad3d-11ea-8389-0e6b16ca92af.PNG)
 ![F](https://user-images.githubusercontent.com/62318770/84569716-8e494c00-ad3d-11ea-8bde-588cf5c354c4.PNG)
-6.Latihan 2 Ketikan kode .html dan .php untuk menampilkan gambar sebagai berikut
+6. Latihan 2 Ketikan kode .html dan .php untuk menampilkan gambar sebagai berikut
 ![M](https://user-images.githubusercontent.com/62318770/84569863-660e1d00-ad3e-11ea-92db-ec7e49bcf104.PNG)
 ![N](https://user-images.githubusercontent.com/62318770/84569865-68707700-ad3e-11ea-8214-a484f8374652.PNG)
 7. Ketikan code formmhs.html dan mhs.php
@@ -24,4 +24,7 @@ Langkah Membuat program biodata dengan kode .html dan .php :
 ![D](https://user-images.githubusercontent.com/62318770/84569527-247c7280-ad3c-11ea-8088-e05df55cb4f9.PNG)
 ![G](https://user-images.githubusercontent.com/62318770/84569717-8ee1e280-ad3d-11ea-9751-086f0b2e87ce.PNG)
 ![H](https://user-images.githubusercontent.com/62318770/84569718-8f7a7900-ad3d-11ea-8c69-aa7ee4a48bda.PNG)
+10. Setelah selesai semua latihan. Buat repository baru di github dengan judul Pemrograman_PHP
+11. Jika sudah membuat repository baru di github langkah selanjutnya upload/push data yg di htdocs
+
 
